@@ -1,0 +1,132 @@
+{
+  "space_id": "chupilka/repro-from-kepler-to-newton",
+  "emoji": "🪐",
+  "created_at": "2026-07-18T01:28:55+00:00",
+  "paper": {
+    "arxiv_id": "2602.06923"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-ij3UfXzgYp"
+  ],
+  "last_page": "conclusion",
+  "local_artifacts": [
+    "kepler-newton-k1/metrics.npz:v0",
+    "kepler-newton-k1/token_embedding.npy:v0",
+    "kepler-newton-k1/checkpoint.pt:v0",
+    "kepler-newton-k1/summary.json:v0",
+    "kepler-newton-k1/artifacts.json:v0",
+    "kepler-newton-k4/probe_predictions.npz:v0",
+    "kepler-newton-k4/spatial_probe.png:v0",
+    "kepler-newton-k4/summary.json:v0",
+    "kepler-newton-k4/artifacts.json:v0",
+    "k3-public-evidence/k3-final-report:v0",
+    "k3-public-evidence/k3-seed-sensitivity:v0",
+    "k3-public-evidence/k3-crossover-figure:v0",
+    "k3-public-evidence/k3-public-evidence-bundle:v0"
+  ],
+  "local_path_artifacts": [
+    {
+      "path": "outputs/k1/k1-smoke-v64-d64-s1/checkpoint.pt",
+      "abs_path": "./outputs/k1/k1-smoke-v64-d64-s1/checkpoint.pt",
+      "size": 134197,
+      "artifact_type": "model"
+    },
+    {
+      "path": "outputs/k1/k1-smoke-v64-d64-s1/token_embedding.npy",
+      "abs_path": "./outputs/k1/k1-smoke-v64-d64-s1/token_embedding.npy",
+      "size": 8320,
+      "artifact_type": "dataset"
+    },
+    {
+      "path": "outputs/k1/k1-smoke-v64-d64-s1/metrics.npz",
+      "abs_path": "./outputs/k1/k1-smoke-v64-d64-s1/metrics.npz",
+      "size": 2925,
+      "artifact_type": "dataset"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/metrics.npz",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/metrics.npz",
+      "size": 301987,
+      "artifact_type": "dataset"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/token_embedding.npy",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/token_embedding.npy",
+      "size": 8320,
+      "artifact_type": "dataset"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/checkpoint.pt",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/checkpoint.pt",
+      "size": 136117,
+      "artifact_type": "model"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/summary.json",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/summary.json",
+      "size": 3894,
+      "artifact_type": "run-record"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/artifacts.json",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/artifacts.json",
+      "size": 1870,
+      "artifact_type": "digest-manifest"
+    },
+    {
+      "path": "outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/remote_status.json",
+      "abs_path": "./outputs/k1/k1-confirmatory-v64-d64-s1-g4181099b/remote_status.json",
+      "size": 1874,
+      "artifact_type": "job-receipt"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/k1_grid25.csv",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/k1_grid25.csv",
+      "size": 11014,
+      "artifact_type": "dataset"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/k1_grid25_report.json",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/k1_grid25_report.json",
+      "size": 8082,
+      "artifact_type": "run-record"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/k1_jobs.json",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/k1_jobs.json",
+      "size": 5013,
+      "artifact_type": "job-manifest"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/k1_source_artifacts.json",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/k1_source_artifacts.json",
+      "size": 36458,
+      "artifact_type": "digest-manifest"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/k1_grid25_public_bundle.zip",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/k1_grid25_public_bundle.zip",
+      "size": 466956,
+      "artifact_type": "evidence-bundle"
+    },
+    {
+      "path": "outputs/k1/k1-grid25-20260718/artifacts.json",
+      "abs_path": "./outputs/k1/k1-grid25-20260718/artifacts.json",
+      "size": 1498,
+      "artifact_type": "digest-manifest"
+    },
+    {
+      "path": "outputs/k3/k3-final-public-20260812/k3_seed_sensitivity.csv",
+      "abs_path": "./outputs/k3/k3-final-public-20260812/k3_seed_sensitivity.csv",
+      "size": 738,
+      "artifact_type": "dataset"
+    }
+  ],
+  "autosync": true,
+  "private": false,
+  "artifacts_bucket": "chupilka/repro-from-kepler-to-newton-artifacts",
+  "local_dashboards": {
+    "kepler-newton-k4": null
+  }
+}

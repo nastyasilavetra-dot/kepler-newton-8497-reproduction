@@ -1,0 +1,53 @@
+{
+  "claim_id": "K1",
+  "title": "Spatial smoothness and tokenization",
+  "source_entrypoint": "sine.py:train_one_model",
+  "common": {
+    "n_layer": 2,
+    "n_head": 1,
+    "n_embd": 32,
+    "num_points_per_trajectory": 100,
+    "n_steps": 20001,
+    "batch_size": 128,
+    "seed": 1
+  },
+  "confirmatory": {
+    "vocab_size": [64, 128, 256, 512, 1024],
+    "num_trajectories": [64, 128, 256, 512, 1024],
+    "lr_schedule": {
+      "initial_lr": 0.001,
+      "multiply_by": 0.1,
+      "at_step": 10000,
+      "paper_protocol": "10000 steps at 1e-3 followed by 10000 steps at 1e-4",
+      "released_code_note": "n_steps=20001 gives one inclusive terminal update beyond the paper's 20000 updates"
+    },
+    "reported_scaling_law": {
+      "form": "1-R2 = A * D^(-alpha_D) * V^(alpha_V)",
+      "A": 0.52,
+      "alpha_D": 1.15,
+      "alpha_V": 1.33,
+      "fit_R2": 0.995
+    }
+  },
+  "probe": {
+    "primary_metric": "embedding_coordinate_r2_heldout_interleaved_5fold",
+    "folds": 5,
+    "fold_assignment": "token_id_mod_folds",
+    "target_coordinates": "linspace_-1_to_1_matching_upstream",
+    "comparator_metric": "embedding_coordinate_r2_upstream_in_sample",
+    "note": "Each token bin is predicted exactly once by a linear regression fitted on the other four interleaved folds."
+  },
+  "smoke": {
+    "vocab_size": 64,
+    "num_trajectories": 64,
+    "n_steps": 101,
+    "lr_schedule": {
+      "initial_lr": 0.001,
+      "multiply_by": 0.1,
+      "at_step": 50,
+      "note": "Canary-only shortened analogue of the released halfway learning-rate drop; not claim evidence."
+    },
+    "batch_size": 32,
+    "use_cpu": true
+  }
+}

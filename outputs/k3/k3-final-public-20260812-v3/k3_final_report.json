@@ -1,0 +1,378 @@
+{
+  "claim_id": "K3",
+  "decision_rule": {
+    "absence_threshold": 0.5,
+    "high_threshold": 0.9,
+    "keplerian_endpoint": 100,
+    "minimum_crossover_gap": 0.2,
+    "newtonian_endpoint": 2
+  },
+  "hashes": {
+    "decision_contract_identifier_sha256": "5d08b386060255ddb3515daa9820a0bc41d3550e9e769599bb227b38bd3c86dc",
+    "final_evidence_ledger_sha256": "479ce0bcca118887b74a368cb5981cf58a5dc0fa4641c5d3891ac153f36b72bd",
+    "final_producer_receipt_sha256": "481b1ada47ff60a1fd303b4ee017b0ece6ed5abf082f77c4f3955a1e586a72d8",
+    "final_verifier_receipt_sha256": "d8cc596002f79741032e0a1f1ac0b3fdaa500f13f6bc565e599a6bcadb033d84",
+    "original_aggregate_sha256": "e1b0de1115a2548983cede9cb32fa1fe62c7ce46c05d6f5c7b42913d2d427eac",
+    "protocol_document_sha256": "630b438b86174797a0bf506ce2be3a9797b50ded56c1ebf48205707a5c0bbe7b",
+    "sensitivity_config_sha256": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+    "sensitivity_report_sha256": "d9eebb677b47196d4fe822c8d988bbae2a330601e3c1dd66c1c60f570442bbb0"
+  },
+  "interpretation": "All five seeds move in the claimed direction, but neither directional endpoint gap reaches the preregistered 0.20 materiality threshold. The result is consistent non-support: suggestive, neither supported nor refuted.",
+  "provenance": {
+    "dataset_aggregate_sha256": "4c7f1e55618ab86f176244cebbff363b69feb205fc61443dcee3758f4e111144",
+    "original_project_commit": "65ed122b8a5c89a61e6a33c978a2cc954b9d0712",
+    "original_run_id": "k3-confirmatory-20260811t105710z-65ed122",
+    "selector_repair_commit": "31d83ab51479317abb1ec6062fdf2403d8fe2cf1",
+    "sensitivity_project_commit": "33db394420be658aa37ee83d4f4e1b4dc7f80ad3",
+    "sensitivity_run_id": "k3-sensitivity-20260811t180833z-33db394"
+  },
+  "repeatability": {
+    "checkpoint_byte_identity_required": false,
+    "paper_style_family_absolute_differences": {
+      "K100": 0.0,
+      "K2": 0.0,
+      "N100": 0.0,
+      "N2": 0.0
+    },
+    "paper_style_gap_absolute_differences": {
+      "keplerian_gap": 0.0,
+      "newtonian_gap": 0.0
+    },
+    "passed": true,
+    "stage1_outcome": "pass"
+  },
+  "schema_version": 1,
+  "scope_limits": [
+    "The primary paper-style probe fits and scores on the same activations, matching Figure 6c; it is not an out-of-sample causal test.",
+    "The held-out probe is secondary and non-verdict-bearing under the sealed protocol.",
+    "Five fixed training seeds characterize sensitivity but do not support a population confidence-interval claim.",
+    "Only block sizes 2 and 100 were repeated across five seeds; the full seven-block transition curve is seed 1 only."
+  ],
+  "seed_one_full_curve": {
+    "block_sizes": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "held_out_secondary": {
+      "directional_result": "inconclusive",
+      "endpoint_scores": {
+        "K100": 0.9990878181975642,
+        "K2": -38.74175258683934,
+        "N100": 0.6538409524920005,
+        "N2": 0.6732663468794389
+      },
+      "keplerian": [
+        0.39123657802794776,
+        -38.74175258683934,
+        0.9067088000415249,
+        0.9667972346595597,
+        0.9543610290306178,
+        0.987633323475099,
+        0.9990878181975642
+      ],
+      "newtonian": [
+        0.9973978922149112,
+        0.6732663468794389,
+        0.636207279713425,
+        0.5805684389372819,
+        0.5753560880309053,
+        0.5763840619291741,
+        0.6538409524920005
+      ],
+      "signed_endpoint_gaps": {
+        "K100-K2": 39.740840405036906,
+        "N2-N100": 0.0194253943874384
+      }
+    },
+    "paper_style": {
+      "directional_result": "inconclusive",
+      "endpoint_scores": {
+        "K100": 0.9994287106408729,
+        "K2": 0.9612125080124998,
+        "N100": 0.8793672111898694,
+        "N2": 0.9995461566319399
+      },
+      "keplerian": [
+        0.4740632328692994,
+        0.9612125080124998,
+        0.9728824553305088,
+        0.9827140319393606,
+        0.973876543075741,
+        0.992376414205548,
+        0.9994287106408729
+      ],
+      "newtonian": [
+        0.9997470677511341,
+        0.9995461566319399,
+        0.9948883360735395,
+        0.9549452724538187,
+        0.9206609958485119,
+        0.9242779988905414,
+        0.8793672111898694
+      ],
+      "signed_endpoint_gaps": {
+        "K100-K2": 0.03821620262837311,
+        "N2-N100": 0.12017894544207053
+      }
+    }
+  },
+  "seed_results": [
+    {
+      "K100": 0.9994287106408729,
+      "K2": 0.9612125080124998,
+      "N100": 0.8793672111898694,
+      "N2": 0.9995461566319399,
+      "keplerian_gap_K100_minus_K2": 0.03821620262837311,
+      "newtonian_gap_N2_minus_N100": 0.12017894544207053,
+      "seed": 1,
+      "verdict": "inconclusive"
+    },
+    {
+      "K100": 0.9982790433103934,
+      "K2": 0.9657612125386306,
+      "N100": 0.9490706771689762,
+      "N2": 0.999480705978355,
+      "keplerian_gap_K100_minus_K2": 0.032517830771762846,
+      "newtonian_gap_N2_minus_N100": 0.05041002880937884,
+      "seed": 2,
+      "verdict": "inconclusive"
+    },
+    {
+      "K100": 0.998777807748149,
+      "K2": 0.9607229110100877,
+      "N100": 0.9366454048566112,
+      "N2": 0.9995634767295348,
+      "keplerian_gap_K100_minus_K2": 0.038054896738061283,
+      "newtonian_gap_N2_minus_N100": 0.06291807187292364,
+      "seed": 3,
+      "verdict": "inconclusive"
+    },
+    {
+      "K100": 0.9973402228473723,
+      "K2": 0.9695165433060363,
+      "N100": 0.9167914668317841,
+      "N2": 0.9998634655240023,
+      "keplerian_gap_K100_minus_K2": 0.02782367954133602,
+      "newtonian_gap_N2_minus_N100": 0.08307199869221815,
+      "seed": 4,
+      "verdict": "inconclusive"
+    },
+    {
+      "K100": 0.9985960183074315,
+      "K2": 0.9651315975090082,
+      "N100": 0.9497667702987188,
+      "N2": 0.9996955684856048,
+      "keplerian_gap_K100_minus_K2": 0.03346442079842327,
+      "newtonian_gap_N2_minus_N100": 0.049928798186886,
+      "seed": 5,
+      "verdict": "inconclusive"
+    }
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sensitivity_ranges": {
+    "K100": {
+      "maximum": 0.9994287106408729,
+      "median": 0.9985960183074315,
+      "minimum": 0.9973402228473723
+    },
+    "K2": {
+      "maximum": 0.9695165433060363,
+      "median": 0.9651315975090082,
+      "minimum": 0.9607229110100877
+    },
+    "N100": {
+      "maximum": 0.9497667702987188,
+      "median": 0.9366454048566112,
+      "minimum": 0.8793672111898694
+    },
+    "N2": {
+      "maximum": 0.9998634655240023,
+      "median": 0.9995634767295348,
+      "minimum": 0.999480705978355
+    },
+    "keplerian_gap": {
+      "maximum": 0.03821620262837311,
+      "median": 0.03346442079842327,
+      "minimum": 0.02782367954133602
+    },
+    "newtonian_gap": {
+      "maximum": 0.12017894544207053,
+      "median": 0.06291807187292364,
+      "minimum": 0.049928798186886
+    }
+  },
+  "title": "Context length: Newtonian versus Keplerian representation",
+  "verdict": {
+    "classification": "consistent_non_support",
+    "inconclusive_count": 5,
+    "primary_k3_verdict": "inconclusive",
+    "refutation_count": 0,
+    "seed_sensitive": false,
+    "support_count": 0
+  },
+  "verification": {
+    "final_report_byte_identity": true,
+    "final_report_fresh_cpu_processes": 2,
+    "original_seven_source_aggregate": {
+      "failed": 0,
+      "producer": 7,
+      "verifier": 7
+    },
+    "sensitivity_fresh_verifier_checks_per_point": 8,
+    "sensitivity_producer_checks_per_point": 8,
+    "sensitivity_receipts": [
+      {
+        "artifact_sha256": {
+          "artifacts.json": "1e9d995111243a973df263ba38705c63a8df1a5da5b8d0af833d7a260fcc8f89",
+          "checkpoint.pt": "198eb1b7c3e14c781d4ebe8c11fc629c8c22c092e150088faa875c6bec49dc8a",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "19e06bc441173b8ce695a44330d697fe725199782c6619695bb7c9f0d06f578d",
+          "evidence.npz": "53847051e5451f8221c043d0dc6c0fc082bc2716ad3f22488d3172fedbc82c9a",
+          "summary.json": "ead1b77c3ec2452de170085d5d7ce325cb2c95235da4f9d234b5a297978c1881"
+        },
+        "block_size": 2,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 1
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "f331e04d6aa15e19e164e58e14fa89ef317ffcfb623e4a006e40dc559a244d14",
+          "checkpoint.pt": "f772abfd5d0303e77163966573bd3690ccb1fa2c3449a2c4a5054db7e09a70c7",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "d79fc3feb07af307e1fa8449d4606dabd3f037193ba1bdb0c702b097719bd1a7",
+          "evidence.npz": "d7a990b2f7b7dd9d37111af014d9fc90bd3dcdca685570c22ae325bacd3e0af0",
+          "summary.json": "2d769976aaa63c7eba89dde50d9450c0c73b731f7c07176cfa2c4d7ac99cf501"
+        },
+        "block_size": 100,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 1
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "1a8f8b53d9cb7995c407c1b73ed8f98634693011e059e6f27792a9e6c9550cea",
+          "checkpoint.pt": "294093bdae390a10defc7756e7331d2638c2321f78831e5443dc6cf3a4173035",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "78960f5c8a427b98bfb066b90250500264336ad134e1faeba5fe5a1c628dc42d",
+          "evidence.npz": "1f1a11f91a0c03354cc0548e9d051e45e37a91701b6be1f41d281dee82a1cc3e",
+          "summary.json": "73ece5f8bb754c8d9b510a59678b25562eac9b3515a06dac35d65a093f479158"
+        },
+        "block_size": 2,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 2
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "68029309c95878e2ef88d0c0b4c2cb2b8442626130d366ce3a31f4dd32464c3a",
+          "checkpoint.pt": "426dd0baf456c59e3ee1ecb54b634bdd08ad2d888f7691b13e2bbf29cdfe6d73",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "e7ff9284662c9155c4a74aeb25f398f9ffd314eaf08079885a0083eb89f53016",
+          "evidence.npz": "32a341571d3c360f3d10487759aeb1df4e3478aa70d0223cce8619cc5c953145",
+          "summary.json": "f7d6a14e22833a533bb1d2a713084d8d13b082810f4e322f1f67dc24e4948821"
+        },
+        "block_size": 100,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 2
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "ac4ccc6583743a86d37d0194de80f5dbc5638cd281045d9a90d83bc05157c422",
+          "checkpoint.pt": "8c89ebcf67e2dde7278578192f086343a406fd4a38a30ce87c09c7f2242e8b7f",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "6be17acf5bb361ace7c027c1e36701efed44bd979609d4a4d68d74c23483a98c",
+          "evidence.npz": "6e8407677ba3c785608332895cb7fa4c5a2d1cfde11557a0ef182a4dd4cdca13",
+          "summary.json": "b59aa4fc7c7aceb2cd22c1c2961507efd2dbc124d507e37e1eb41e391d1463c8"
+        },
+        "block_size": 2,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 3
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "0155e9da779b69e42da3143525903d841c0d5b0f82f48651913b1e83a1673951",
+          "checkpoint.pt": "9685bbc120529412bc5b58c9795920893041e49aa030077d3ce751ebb9a8392d",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "d39faeb244caef0d0b43cfa9bf2ce82f4e9929d8f8c9752ac152bb3681749e99",
+          "evidence.npz": "54579e25d6f9eaef37534e092ff9f778266e927f2d449629ffa0e1e81671ebb5",
+          "summary.json": "c17dd5c68891a6dd1fff0e17faefcc5f39cfd2bd2698db3a0db4b6d9beceea20"
+        },
+        "block_size": 100,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 3
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "4fbd2f7f3301c6d25c119cb7de4a18df35910983464f5aac260a7ca40f749a41",
+          "checkpoint.pt": "ab048cf99fd77e672635a6fc7120483d8c20add54c3708f6626d429cff0fc90b",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "7bdb9c328df84ad268a82ee5ebf16da1b7fc62958dbe846e42bbe4ed83aad6e3",
+          "evidence.npz": "966fdbebfe1c2946d13cbd2b72f1bee18dfeb9022f4bcafd069a8007b24ef771",
+          "summary.json": "9f2b3b231ac5fda4ba7c68f1d5c32d72019d4698a2b74a2cfc772b64765ddf52"
+        },
+        "block_size": 2,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 4
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "73b0b7392a458e14f73e8f0498abeb48dbc8af36665edd352c8b12e94eefecb1",
+          "checkpoint.pt": "d1517b6f5d19170dc6969e8825cf5389a1948c32199cb62ed537611f576f7dd9",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "96b2b9c5963797441f101a25a40132cd32ce32f47226db56acaf18488b3b67d4",
+          "evidence.npz": "4767dde7434d7d60c6afe70ecedcc777259276c0cd2290d8dece511dcea4987f",
+          "summary.json": "1517ac83fe764ebccba8e9fd2a4cbdaee8cde43b69fe4353cb4562383bac85c9"
+        },
+        "block_size": 100,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 4
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "3d7909792b463e0a807a36f0bbae0f69a78a01238d71814ba3831fdcebded415",
+          "checkpoint.pt": "ce3aef4d92251df98865660fef0ef4486ae014710eea8dd34e1f3d650d93f106",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "74d00480be496a94a07a282a225b7884bee09b958011132af34b0f9d9c03ff5d",
+          "evidence.npz": "7437e6652d5b45dea790df543793a8b1d2cf552ebfa2e008db2555a53a3212c0",
+          "summary.json": "4189808e967fa9bdc2777d2f785d3a44fea6cbe826c476874d620c6a87c2199d"
+        },
+        "block_size": 2,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 5
+      },
+      {
+        "artifact_sha256": {
+          "artifacts.json": "c55ef3be82002bf0948b0223bc64835b869b64134551c6352d5a14fcb6a7a71d",
+          "checkpoint.pt": "23bb7eb3d1b01a097dbe4d06d1dc4ae40f202329f6601df199e72ae556e32dc7",
+          "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+          "diagnostic.png": "4821c8e1b9e32139dedb32bfc5aa1f47a274a7c4d03cae1fbdef7bdeb46111f7",
+          "evidence.npz": "76d75b92b3676e321bb205f930039a19b87d28a48bd0bf2681267912f23fc94b",
+          "summary.json": "c8e5c73ae04ca6d3c6ccb256410131dadf61a9925371db1ae96bbc324d96576c"
+        },
+        "block_size": 100,
+        "fresh_verifier_checks_passed": 8,
+        "producer_checks_passed": 8,
+        "seed": 5
+      }
+    ],
+    "sensitivity_training_points": 10
+  }
+}

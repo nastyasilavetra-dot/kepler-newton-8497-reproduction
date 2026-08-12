@@ -1,0 +1,18 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+outputs/*
+!outputs/k3/
+outputs/k3/*
+!outputs/k3/k3-final-public-20260812-v3/
+!outputs/k3/k3-final-public-20260812-v3/**
+*.pyc
+.coverage
+htmlcov/
+
+# Trackio runtime state remains local; the static logbook is versioned.
+.trackio/data/
+.trackio/cache/

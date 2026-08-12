@@ -1,0 +1,142 @@
+{
+  "paper": {
+    "title": "From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers",
+    "icml_submission": 8497,
+    "openreview_id": "ij3UfXzgYp",
+    "arxiv_id": "2602.06923"
+  },
+  "repository": {
+    "url": "https://github.com/KindXiaoming/newton-kepler.git",
+    "commit": "d1e37bd3597ae507b1726e10d9b40ff942606ab3",
+    "license": null,
+    "license_note": "No LICENSE or COPYING file is present in the pinned tracked tree. This reproduction executes a gitignored checkout and does not redistribute upstream source.",
+    "tracked_file_count": 25,
+    "files": [
+      {
+        "path": "README.md",
+        "size_bytes": 4564,
+        "sha256": "96758aab76b0ac231f967df4bb938a29439222a407df2311b76f5c4ab259af58"
+      },
+      {
+        "path": "__pycache__/model.cpython-310.pyc",
+        "size_bytes": 12577,
+        "sha256": "99d47e32213724a73db51a0fcead6c37994a3cfbea866bd4a10d2e63a0d2e8b5"
+      },
+      {
+        "path": "__pycache__/model_cv.cpython-310.pyc",
+        "size_bytes": 12971,
+        "sha256": "2728c767ba84f09efea688f10b156f831940fb3385b8c5e2191531b77c98c259"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/__pycache__/model.cpython-310.pyc",
+        "size_bytes": 14932,
+        "sha256": "d4c93609b00dcc2bc580b5081e560d8d8951b72f10ff457d5406ca8508729a22"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/__pycache__/nanogpt.cpython-310.pyc",
+        "size_bytes": 18886,
+        "sha256": "4fd2efeda6eb3348a7dda7b4c104fe5d319314d43f7dff0c39977e17ae68895f"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/__pycache__/train_utils.cpython-310.pyc",
+        "size_bytes": 21037,
+        "sha256": "16b293efd4b92a21cd07133e7a00e9c2e58cdcd063c22ead1e192f0ab1c44c8c"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/fig2_analysis_spatial.ipynb",
+        "size_bytes": 959394,
+        "sha256": "3bde4c70c061df0965bb1d0511839cc6cfa15db0de7785d74d0456932a9d2717"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/model.py",
+        "size_bytes": 20467,
+        "sha256": "c3ff704ab3fd626f8fbc9714e5d3e5f008e259b86dcbb7145d178692785afee7"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/nanogpt.py",
+        "size_bytes": 27982,
+        "sha256": "9e97816f66ef3886e4ac33db6178e4cc98fadc4ec67adea2e4bfa56acf3d0b40"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/ntp_config.yaml",
+        "size_bytes": 199,
+        "sha256": "5fd6b6d3dbc627125c96dfd7edb4645330f177bfa3257470091d080b09bcf153"
+      },
+      {
+        "path": "fig2_vafa_spatial_map/train_utils.py",
+        "size_bytes": 33656,
+        "sha256": "64b174fbb92f7b320270f3c042ea00d6685d63e3d0a6a56a23d8cc91874c29a5"
+      },
+      {
+        "path": "fig3a_1d_sine_wave_embedding_evolution.ipynb",
+        "size_bytes": 107643,
+        "sha256": "8b408490470a0df7cf66eb124adddedf1dade989142ae9d9949d72a3ed37a1e1"
+      },
+      {
+        "path": "fig3b_1d_sine_wave_scaling_law.ipynb",
+        "size_bytes": 330293,
+        "sha256": "5a272b3d487e525dc6b78c59dc1ce10fc4769da9a4b2b95f7992a981fcb2801b"
+      },
+      {
+        "path": "fig4_kepler_noisy_context_learning.ipynb",
+        "size_bytes": 94080,
+        "sha256": "bfe498ef178e7309896519f825d04248638107467b4735a91d680418fc27ee2e"
+      },
+      {
+        "path": "fig5_regression_classification_comparison.ipynb",
+        "size_bytes": 487626,
+        "sha256": "6df6d4e5fdaf4878b69884f8b97cf0088bed1e99e6b6170f73279088bbf8d991"
+      },
+      {
+        "path": "fig6_block_size_kepler_newton.ipynb",
+        "size_bytes": 944588,
+        "sha256": "a2552c1ce2680357086be98c0b2beaff1b649f65cc965c1b9912f9fcbdc389e9"
+      },
+      {
+        "path": "generate_dataset.py",
+        "size_bytes": 7179,
+        "sha256": "068a0dfce2c39e9c4a18d564bf8464e683560f6e408c6331b6a2449df19cb05a"
+      },
+      {
+        "path": "generate_kepler_cv.py",
+        "size_bytes": 12571,
+        "sha256": "c89a64a8fccb99a740ec1318290d822431ee917dd4409c99191bf9806e1734eb"
+      },
+      {
+        "path": "kepler.py",
+        "size_bytes": 59569,
+        "sha256": "71d5c1fd9d582e6d70f060bcd6f6069f29222a10304192ed660fb2ece60c451d"
+      },
+      {
+        "path": "kepler_cv.py",
+        "size_bytes": 37155,
+        "sha256": "822d8d2baf5e953e0475a74a6b5eb0a55b0a059bf6e7438fffa0c65ca5ab59e3"
+      },
+      {
+        "path": "kepler_cv_blocksize.py",
+        "size_bytes": 65039,
+        "sha256": "19a50674a99e0718ff10ad65ecf7f7e4cc48095baf5d481e893cefde1d38025d"
+      },
+      {
+        "path": "model.py",
+        "size_bytes": 16351,
+        "sha256": "055b65c17db9c8dfd4fd35f7477f6d4e56e0f7828637aef1e8387966a23f65ce"
+      },
+      {
+        "path": "model_cv.py",
+        "size_bytes": 18153,
+        "sha256": "8113ffcb84f6953f4939b094aee8bc6b44a5181bda359cad114c15455323337f"
+      },
+      {
+        "path": "requirements.txt",
+        "size_bytes": 187,
+        "sha256": "4a79651b3dbbe3d2874d217f026d7a449abc0f6e4543d3b4cdaeaad9883e18f7"
+      },
+      {
+        "path": "sine.py",
+        "size_bytes": 23706,
+        "sha256": "9231f94e562de63370b3483c9ff5f9e57399fbe1124af0e71c7802e62d7731a2"
+      }
+    ]
+  }
+}

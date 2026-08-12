@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "claim_id": "K1",
+  "evidence_role": "confirmatory_paper_style_point_with_optional_final_strict_diagnostic",
+  "supports_claim_verdict": false,
+  "eligible_for_paper_style_aggregate": true,
+  "eligible_for_optional_peak_aligned_strict_aggregate": false,
+  "strict_extension_limitation": "The paper-style max(R2s) endpoint is complete and usable. The sealed harness stores the optional held-out probe only for the final embedding, not the peak-R2 embedding.",
+  "job": {
+    "provider": "Hugging Face Jobs",
+    "id": "6a5b6bfcbee6ee1cf4ecf462",
+    "url": "https://huggingface.co/jobs/chupilka/6a5b6bfcbee6ee1cf4ecf462",
+    "terminal_stage": "COMPLETED",
+    "flavor": "l4x1",
+    "accelerator": "NVIDIA L4 24GB",
+    "created_at": "2026-07-18T12:05:16.313000+00:00",
+    "remote_started_at": "2026-07-18T12:07:09.391019+00:00",
+    "remote_completed_at": "2026-07-18T12:09:45.237238+00:00",
+    "wrapper_elapsed_seconds": 155.84622706599998,
+    "training_and_final_probe_seconds": 126.62621098000001,
+    "estimated_cost_usd_at_0_80_per_hour": 0.03463249490355555,
+    "estimated_cost_is_billing_statement": false,
+    "automatic_retry": false
+  },
+  "protocol": {
+    "harness_commit": "4181099b482a77a3eb632c724da277f9f0bf389b",
+    "harness_bundle_sha256": "fdcdb399c0f4d72c0f6d5286ae76be564fbb412891ed3480ed3357516e264392",
+    "remote_script_sha256": "147803bad65dc77c366530a611757ffe0cd3717d1c3aef3daf057adf3d7a5ca0",
+    "config_sha256": "677ffdcb9c0b3ea72031bff556af6a01f2f934be65bcbe415efdc93b6b859de0",
+    "upstream_manifest_sha256": "7819efdfa949d767ff1ef8d3deaf50be6e940b9a830b7867bb48f18c011b1788",
+    "upstream_commit": "d1e37bd3597ae507b1726e10d9b40ff942606ab3",
+    "vocab_size": 64,
+    "num_trajectories": 64,
+    "seed": 1,
+    "updates": 20001,
+    "device": "cuda"
+  },
+  "metrics": {
+    "updates_per_second": 157.95307973922604,
+    "paper_style_max_upstream_in_sample_r2": 0.9945915939736454,
+    "paper_style_max_step": 325,
+    "paper_style_expected_r2_from_notebook_fit": 0.9946554298900455,
+    "paper_style_observed_minus_expected_r2": -0.00006383591640013453,
+    "final_upstream_in_sample_r2": 0.9307712462148108,
+    "final_heldout_interleaved_5fold_r2": 0.540791099836558,
+    "final_heldout_fold_r2": [
+      0.7191272115986659,
+      0.11708575887805428,
+      0.6764862380500968,
+      0.5354377794551861,
+      0.6788403706607875
+    ],
+    "initial_train_loss": 4.145196914672852,
+    "final_train_loss": 0.005318935960531235,
+    "initial_test_loss_random_batch": 4.133657455444336,
+    "minimum_test_loss_random_batch": 2.0813252925872803,
+    "minimum_test_loss_step": 399,
+    "final_test_loss_random_batch": 12.828693389892578
+  },
+  "artifacts": {
+    "bucket": "chupilka/icml-2026-kepler-k1",
+    "bucket_private": true,
+    "prefix": "results/k1-l4-v64-d64-20260718T115253Z/",
+    "sha256": {
+      "remote_status.json": "3887a265b6c6974ad8a2d132290d73145939cb8246bdff8987b695e42773d23d",
+      "artifacts.json": "f00898ff5ae7ce76588c5d8d5b0c66f64fe1d601689b82d3bcb40bb919495928",
+      "checkpoint.pt": "f2d89ea07030a9002886a986e4c616829b69f64fe9e9f32547317862c34ef0da",
+      "metrics.npz": "5993f551f1942131e6e01f3cbfd7d2711254b9cd1c87948a075421e69fcd19de",
+      "summary.json": "9f099fdb2de7862e6399d1cee61d8091f8a1774290ca8221bcb2a74a6b68aa9b",
+      "token_embedding.npy": "cfe78f851b69ce0961d33d35347cddd0e700aee298560fd18a7a9b22fc43e151",
+      "job.log": "ce56966bb2d3343e1e850bdec7882b8c438967270f14ad1c936c4e7e37d51368"
+    }
+  },
+  "verification": {
+    "independent_checks_passed": 36,
+    "independent_checks_failed": 0,
+    "artifact_sizes_and_hashes": "passed",
+    "checkpoint_weights_only_load": "passed",
+    "checkpoint_state_tensors": 29,
+    "checkpoint_embedding_matches_npy": true,
+    "recomputed_probe_matches_summary": true,
+    "maximum_fold_r2_absolute_recompute_delta": 9.992007221626409e-16,
+    "metric_arrays_finite_and_length_20001": true,
+    "learning_rate_transition_exact": true,
+    "committed_provenance_hashes_match": true,
+    "upstream_checkout_clean_after_execution": true
+  }
+}

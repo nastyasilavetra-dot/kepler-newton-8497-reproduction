@@ -1,0 +1,71 @@
+{
+  "artifact_sha256": {
+    "artifacts.json": "df748758a288c823e9306dea287c505df88f01bd54d7f794c3bc8dd735b7833f",
+    "config.json": "387b78f959e473037e12b21e5d52b39e33099cf42bd35920c8f151eb49b9de5e",
+    "summary.json": "e1b0de1115a2548983cede9cb32fa1fe62c7ce46c05d6f5c7b42913d2d427eac"
+  },
+  "authenticated_tasks": {
+    "distinct": true,
+    "producer": "ta-01KZRES11SSSPVPZAZ8H8D429R",
+    "verifier": "ta-01KZRFP1QM0XX6GK39MD5BZ5AR"
+  },
+  "claim_id": "K3",
+  "dataset_aggregate_sha256": "4c7f1e55618ab86f176244cebbff363b69feb205fc61443dcee3758f4e111144",
+  "decision_rule": {
+    "absence_threshold": 0.5,
+    "aggregate_required_for_verdict": true,
+    "high_threshold": 0.9,
+    "keplerian_endpoint": 100,
+    "minimum_crossover_gap": 0.2,
+    "newtonian_endpoint": 2
+  },
+  "held_out": {
+    "directional_result": "inconclusive",
+    "endpoint_minima": {
+      "K100": 0.9989084817871775,
+      "K2": -133.153664873407,
+      "N100": 0.5660061847066928,
+      "N2": 0.3175833312977927
+    },
+    "endpoint_scores": {
+      "K100": 0.9990878181975642,
+      "K2": -38.74175258683934,
+      "N100": 0.6538409524920005,
+      "N2": 0.6732663468794389
+    },
+    "signed_endpoint_gaps": {
+      "K100-K2": 39.740840405036906,
+      "N2-N100": 0.0194253943874384
+    }
+  },
+  "one_seed_limitation": "All seven source runs use one shared seed and have no training or seed replicates; this aggregate does not estimate run-to-run or seed-to-seed uncertainty.",
+  "paper_style": {
+    "directional_result": "inconclusive",
+    "endpoint_minima": {
+      "K100": 0.9992828344135412,
+      "K2": 0.9159806605987744,
+      "N100": 0.8477398968455521,
+      "N2": 0.9993135056775091
+    },
+    "endpoint_scores": {
+      "K100": 0.9994287106408729,
+      "K2": 0.9612125080124998,
+      "N100": 0.8793672111898694,
+      "N2": 0.9995461566319399
+    },
+    "signed_endpoint_gaps": {
+      "K100-K2": 0.03821620262837311,
+      "N2-N100": 0.12017894544207053
+    }
+  },
+  "passed": true,
+  "primary_verdict": "inconclusive",
+  "project_bundle_sha256": "55f6d4cbe75699e89ec3bd1b0df567473358733ff8ee2deec3d4890172fab154",
+  "project_commit": "65ed122b8a5c89a61e6a33c978a2cc954b9d0712",
+  "run_id": "k3-confirmatory-20260811t105710z-65ed122",
+  "verification_checks": {
+    "failed": 0,
+    "producer": 7,
+    "verifier": 7
+  }
+}

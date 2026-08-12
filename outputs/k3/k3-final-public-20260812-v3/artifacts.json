@@ -1,0 +1,21 @@
+{
+  "files": {
+    "k3_crossover.png": {
+      "bytes": 145939,
+      "sha256": "bf2ab108095de2eb1224feefe493a88b82fe704369600a52db667e72b50e7256"
+    },
+    "k3_final_report.json": {
+      "bytes": 15015,
+      "sha256": "4ac828dbef0ef6584a8d50c0209a61edd2b4a98280757f876bc92e9deb302f89"
+    },
+    "k3_public_evidence_bundle.zip": {
+      "bytes": 174011,
+      "sha256": "7fa06511137266e4a131602b22c4420f3b1b3064e927c06a20fdce93a93655b7"
+    },
+    "k3_seed_sensitivity.csv": {
+      "bytes": 738,
+      "sha256": "0f4f08a250a35c0dcf044bffa303e025be04f050edf70146a4dcae981b601b96"
+    }
+  },
+  "schema_version": 1
+}

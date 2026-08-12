@@ -1,0 +1,23 @@
+{
+  "receipt_type": "k2_fresh_aggregate_verify",
+  "recorded_at_utc": "2026-07-31T18:26:03Z",
+  "modal_app_id": "ap-cVHfzwvQsiFvekxPkVEvDJ",
+  "modal_app_url": "https://modal.com/apps/chupilka/main/ap-cVHfzwvQsiFvekxPkVEvDJ",
+  "exit_code": 0,
+  "result": {
+    "artifacts_manifest_sha256": "078ae6cb2e803f9b8623c7371d85d8453585591d38e15ad5b812fb665048ddd2",
+    "client_wall_seconds": 549.6373749170452,
+    "independent_fresh_container": true,
+    "passed": true,
+    "remote_verifier": {
+      "checks_failed": 0,
+      "checks_passed": 31,
+      "failures": [],
+      "passed": true
+    },
+    "summary_sha256": "853e898106ed9ae8a62b8f50fc9dfab31ea965d7f4628e70f20eba0ba1b03575",
+    "training_executed": false,
+    "verdict": "support",
+    "verification_wall_seconds": 544.935306278
+  }
+}

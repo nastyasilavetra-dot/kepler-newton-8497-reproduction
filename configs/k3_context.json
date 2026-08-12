@@ -1,0 +1,91 @@
+{
+  "claim_id": "K3",
+  "title": "Context length selects Newtonian or Keplerian representation",
+  "source_entrypoint": "kepler_cv_blocksize.py:train_one_model",
+  "probe_aliases": {
+    "force_magnitude": "F_magnitude",
+    "force_x": "Fx",
+    "force_y": "Fy",
+    "semi_major_axis": "a",
+    "semi_minor_axis": "b",
+    "lrl_x": "LRL_x",
+    "lrl_y": "LRL_y"
+  },
+  "hook_inventory": [
+    "block_0_attn_output",
+    "block_0_after_attn_merge",
+    "block_0_mlp_output",
+    "block_0_after_mlp_merge",
+    "block_0_mlp_hidden",
+    "block_1_attn_output",
+    "block_1_after_attn_merge",
+    "block_1_mlp_output",
+    "block_1_after_mlp_merge",
+    "block_1_mlp_hidden",
+    "input_embed",
+    "after_pos_emb",
+    "after_ln_f"
+  ],
+  "probe_selection": {
+    "paper_style_layer_selection": "maximum_same_sample_r2_last_per_target",
+    "held_out_layer_selection": "training_r2_last",
+    "held_out_layer_selection_uses_held_out_scores": false,
+    "held_out_role": "secondary_non_verdict_bearing",
+    "held_out_reporting": "For each target, select the layer with maximum training-split r2_last, then report held-out r2_last at that fixed layer. Held-out scores never select their own layer."
+  },
+  "confirmatory": {
+    "block_size": [1, 2, 5, 10, 20, 50, 100],
+    "device": "cuda",
+    "num_trajectories": 10000,
+    "num_points_per_trajectory": 100,
+    "noise_scale": 0.1,
+    "n_layer": 2,
+    "n_head": 1,
+    "n_embd": 32,
+    "input_dim": 2,
+    "attention_alpha": 0.0,
+    "bias": true,
+    "dropout": 0.0,
+    "n_steps": 20001,
+    "lr": 0.001,
+    "lr_schedule": {
+      "multiply_by": 0.1,
+      "at_step": 10000
+    },
+    "prob_freq": 100,
+    "loss_mask": "all",
+    "batch_size": 128,
+    "effective_batch_size_formula": "batch_size * 100 // block_size",
+    "optimizer": "torch.optim.AdamW",
+    "optimizer_betas": [0.9, 0.999],
+    "optimizer_epsilon": 1e-8,
+    "weight_decay": 0.0,
+    "seed": 1,
+    "newton_probes": ["force_magnitude", "force_x", "force_y"],
+    "kepler_probes": ["semi_major_axis", "semi_minor_axis", "lrl_x", "lrl_y"],
+    "paper_style_probe": "fit and score on the same activations, matching released code; label as in-sample/resubstitution R2",
+    "independent_probe_split": "fit on training trajectories and score on held-out trajectories/orbital identities; report separately"
+  },
+  "decision_rule": {
+    "newtonian_endpoint": 2,
+    "keplerian_endpoint": 100,
+    "high_threshold": 0.90,
+    "absence_threshold": 0.50,
+    "minimum_crossover_gap": 0.20,
+    "aggregate_required_for_verdict": true
+  },
+  "released_code_hazard": "Sweep preflight filename includes seed but saved filename omits seed, so reruns may not skip completed results.",
+  "smoke": {
+    "block_size": 20,
+    "num_trajectories": 64,
+    "noise_scale": 0.1,
+    "n_layer": 2,
+    "n_embd": 32,
+    "n_steps": 51,
+    "lr": 0.001,
+    "prob_freq": 50,
+    "loss_mask": "all",
+    "batch_size": 16,
+    "seed": 1
+  }
+}

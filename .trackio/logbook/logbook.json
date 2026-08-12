@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "title": "Repro - From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers",
+  "emoji": "🪐",
+  "space_id": "chupilka/repro-from-kepler-to-newton",
+  "paper": {
+    "arxiv_id": "2602.06923"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-ij3UfXzgYp"
+  ],
+  "updated_at": "2026-08-12T13:54:00+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "methods-and-setup",
+        "title": "Methods and setup",
+        "file": "pages/methods-and-setup/page.md",
+        "children": []
+      },
+      {
+        "slug": "k1-spatial-smoothness-and-tokenization",
+        "title": "K1 — Spatial smoothness and tokenization",
+        "file": "pages/k1-spatial-smoothness-and-tokenization/page.md",
+        "children": []
+      },
+      {
+        "slug": "k2-noisy-context-robustness",
+        "title": "K2 — Noisy-context robustness",
+        "file": "pages/k2-noisy-context-robustness/page.md",
+        "children": []
+      },
+      {
+        "slug": "k3-context-length-newton-vs-kepler",
+        "title": "K3 — Context length: Newton vs Kepler",
+        "file": "pages/k3-context-length-newton-vs-kepler/page.md",
+        "children": []
+      },
+      {
+        "slug": "k4-vafa-checkpoint-locality",
+        "title": "K4 — Vafa checkpoint locality",
+        "file": "pages/k4-vafa-checkpoint-locality/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-results",
+        "title": "Negative results",
+        "file": "pages/negative-results/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      },
+      {
+        "slug": "kepler-newton-k1",
+        "title": "kepler-newton-k1",
+        "file": "pages/kepler-newton-k1/page.md",
+        "children": []
+      },
+      {
+        "slug": "kepler-newton-k4",
+        "title": "kepler-newton-k4",
+        "file": "pages/kepler-newton-k4/page.md",
+        "children": []
+      },
+      {
+        "slug": "kepler-newton-k2",
+        "title": "Kepler → Newton · K2",
+        "file": "pages/kepler-newton-k2/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 20230,
+  "revision": "1786542840205849000"
+}

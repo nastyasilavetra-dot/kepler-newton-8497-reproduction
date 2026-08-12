@@ -1,0 +1,46 @@
+{
+  "captured_on": "2026-07-18",
+  "challenge_space": "ICML-2026-agent-repro/challenge",
+  "challenge_commit": "40062b5a744ba2c069639f5e7e8b7c21c702bc3d",
+  "challenge_last_modified": "2026-07-17T16:35:21.000Z",
+  "paper": {
+    "submission": 8497,
+    "openreview_id": "ij3UfXzgYp",
+    "arxiv_id": "2602.06923",
+    "arxiv_version": "2602.06923v1",
+    "authors_from_arxiv": [
+      "Ziming Liu",
+      "Sophia Sanborn",
+      "Surya Ganguli",
+      "Andreas Tolias"
+    ],
+    "pdf": {
+      "url": "https://arxiv.org/pdf/2602.06923v1",
+      "size_bytes": 15049707,
+      "sha256": "705de6b9fb5740ed0ec95fb15d625becc3c0ee4d5c7c4ea8fa56fbe9cf87adf5"
+    },
+    "title": "From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers"
+  },
+  "default_claims": [
+    "Spatial smoothness is required for transformers to learn any world model on planetary-motion data.",
+    "Spatial stability through correcting in-context noise perturbations makes predictions robust to noise.",
+    "Temporal locality with spatial smoothness induces a Newtonian world model; without it, transformers induce a Keplerian world model."
+  ],
+  "anchored_claims": [
+    "Standard tokenization of continuous planetary-motion data breaks spatial continuity, so that two physically close points falling into different bins are treated as unrelated; correcting this via reduced vocabulary size or continuous coordinates is needed for transformers to learn a coherent world model, and vocabulary size significantly affects when a spatial map emerges (Section 2, Figure 3).",
+    "Without noisy-context training, autoregressive transformer predictions on continuous orbital variables accumulate error over rollouts; injecting Gaussian noise into the training context (optimal σ = 0.1) restores robustness to in-context perturbations at inference time (Section 3, Figure 4).",
+    "Context length controls which world model emerges: a short context length of 2 induces a Newtonian, force-based representation (R² ≈ 0.999), whereas a long context length of 100 induces a Keplerian, orbital-parameter representation (R² ≈ 0.998), demonstrating that temporal locality combined with spatial smoothness favors physically causal (Newtonian) over curve-fitting (Keplerian) world models (Section 4, Figure 6).",
+    "Vafa et al.'s original transformer embeddings exhibit poor spatial locality (R² ≈ 0.86), motivating the paper's proposed inductive-bias corrections (Section 2, Figure 2)."
+  ],
+  "claim_precedence": "The live challenge frontend merges default and anchored claims with anchored claims taking priority per OpenReview id.",
+  "maximum_points": 8,
+  "public_attempts_at_capture": 0,
+  "organizer_gpu_credit_slots_available": 0,
+  "sources": {
+    "readme": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/README.md",
+    "claims": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims.json",
+    "anchored_claims": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/claims_anchored.json",
+    "paper_index": "https://huggingface.co/spaces/ICML-2026-agent-repro/challenge/resolve/main/index.json",
+    "verdicts": "https://huggingface.co/datasets/ICML-2026-agent-repro/verdicts/resolve/main/verdicts.json"
+  }
+}

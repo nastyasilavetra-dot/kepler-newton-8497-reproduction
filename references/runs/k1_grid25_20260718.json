@@ -1,0 +1,193 @@
+{
+  "compute": {
+    "automatic_retry": false,
+    "estimate_is_billing_statement": false,
+    "estimated_total_cost_usd_at_0_80_per_hour": 0.9099810268528888,
+    "hardware": "NVIDIA L4 (l4x1)",
+    "price_usd_per_hour_used_for_estimate": 0.8,
+    "total_training_and_final_probe_seconds": 3362.96072439,
+    "total_wrapper_elapsed_seconds": 4094.914620838
+  },
+  "final_diagnostic_summary": {
+    "final_heldout_interleaved_5fold_r2_range": [
+      0.540791099836558,
+      0.9975173244850036
+    ],
+    "final_upstream_in_sample_r2_range": [
+      0.7245852139836084,
+      0.9996045438518218
+    ],
+    "peak_r2_range": [
+      0.7887007544108212,
+      0.9997036002033616
+    ],
+    "points_final_heldout_below_peak_paper_metric": 25
+  },
+  "generated_at": "2026-07-18T13:02:38.380491+00:00",
+  "interpretation_boundary": "The sealed grid directly reproduces Figure 3b's peak in-sample scaling endpoint. The broader preregistered K1 claim remains inconclusive: the continuous-coordinate control was not run, and the final held-out probe shows the expected vocabulary direction in only 13/20 comparisons. Its final-checkpoint timing is also not aligned with the paper's best-over-training endpoint, which limits comparison but was not an originally preregistered requirement.",
+  "monotonicity": {
+    "final_heldout_diagnostic": {
+      "greater_data_adjacent_pairs_in_expected_direction": 20,
+      "greater_data_adjacent_pairs_total": 20,
+      "greater_data_fraction": 1.0,
+      "larger_vocabulary_adjacent_pairs_in_expected_worse_direction": 13,
+      "larger_vocabulary_adjacent_pairs_total": 20,
+      "larger_vocabulary_expected_direction_fraction": 0.65
+    },
+    "paper_endpoint": {
+      "greater_data_adjacent_pairs_in_expected_direction": 19,
+      "greater_data_adjacent_pairs_total": 20,
+      "greater_data_fraction": 0.95,
+      "larger_vocabulary_adjacent_pairs_in_expected_worse_direction": 20,
+      "larger_vocabulary_adjacent_pairs_total": 20,
+      "larger_vocabulary_expected_direction_fraction": 1.0
+    }
+  },
+  "paper": {
+    "arxiv_id": "2602.06923v1",
+    "claim_id": "K1",
+    "figure": "Figure 3b left",
+    "openreview_id": "ij3UfXzgYp",
+    "title": "From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers"
+  },
+  "paper_style_scaling_fit": {
+    "A_training_tokens": 0.8672579495819276,
+    "A_training_tokens_95pct_wald_interval_delta_method": [
+      0.12444921783547491,
+      1.6100666813283802
+    ],
+    "A_training_tokens_standard_error_delta_method": 0.37898404680941467,
+    "A_trajectory": 0.003324731470036271,
+    "A_trajectory_95pct_wald_interval": [
+      0.0012034295236149624,
+      0.00544603341645758
+    ],
+    "A_trajectory_standard_error": 0.0010822969114394432,
+    "alpha_D": 1.208195857605147,
+    "alpha_D_95pct_wald_interval": [
+      1.1350206672763072,
+      1.2813710479339868
+    ],
+    "alpha_D_standard_error": 0.037334280780020324,
+    "alpha_V": 1.3212680721017074,
+    "alpha_V_95pct_wald_interval": [
+      1.2398426811859364,
+      1.4026934630174783
+    ],
+    "alpha_V_standard_error": 0.041543566793760714,
+    "centered_normalization_comparison": {
+      "notebook_exact_fit_1_minus_r2": 0.006820587011065457,
+      "reproduction_free_fit_1_minus_r2": 0.006223885582164664,
+      "reproduction_relative_to_notebook": -0.08748534809873809,
+      "training_tokens": 25600,
+      "vocab_size": 256
+    },
+    "coefficient_relative_difference_from_exact_notebook": {
+      "A_training_tokens": 0.6738110719803643,
+      "alpha_D": 0.04866460810356754,
+      "alpha_V": -0.0050984405565593915
+    },
+    "coefficient_relative_difference_from_rounded_paper": {
+      "A_training_tokens": 0.6678037491960145,
+      "alpha_D": 0.050605093569693116,
+      "alpha_V": -0.006565359322024622
+    },
+    "covariance": [
+      [
+        1.1713666045113581e-06,
+        -3.901682132547229e-05,
+        2.0009697825186024e-05
+      ],
+      [
+        -3.901682132547229e-05,
+        0.001725867941947658,
+        -1.052431621419882e-11
+      ],
+      [
+        2.0009697825186024e-05,
+        -1.052431621419882e-11,
+        0.001393848521361395
+      ]
+    ],
+    "fit_r2_original_1_minus_r2_space": 0.9946678583613964,
+    "form_token_units": "1-R2 = A_tokens * V^alpha_V * D_tokens^(-alpha_D)",
+    "form_trajectory_units": "1-R2 = A_trajectory * V^alpha_V * D_trajectories^(-alpha_D)",
+    "maximum_absolute_residual_original_1_minus_r2_space": 0.008072374804189444,
+    "notebook_exact": {
+      "A_training_tokens": 0.5181337153875043,
+      "A_trajectory": 0.002571496,
+      "alpha_D": 1.152128,
+      "alpha_V": 1.328039,
+      "reported_fit_r2": 0.99542
+    },
+    "notebook_exact_exponents_refit_on_reproduction": {
+      "A_training_tokens": 0.5018752064229915,
+      "fit_r2_original_1_minus_r2_space": 0.9941214693288387
+    },
+    "notebook_exact_fixed_law_fit_r2_on_reproduction_grid": 0.9927551098105044,
+    "notebook_exact_fixed_law_rmse_on_reproduction_grid": 0.0037451952179591236,
+    "paper_reported_fixed_law_fit_r2_on_reproduction_grid": 0.9876561722152626,
+    "paper_reported_fixed_law_rmse_on_reproduction_grid": 0.004888588519919811,
+    "paper_reported_rounded": {
+      "A_training_tokens": 0.52,
+      "alpha_D": 1.15,
+      "alpha_V": 1.33,
+      "reported_fit_r2": 0.995
+    },
+    "rmse_original_1_minus_r2_space": 0.0032129901571823698,
+    "uncertainty_limitation": "Covariance/Wald intervals are fit-local diagnostics that assume independent, homoscedastic residuals under the nonlinear model. All 25 points share one seed and have no training replicates, so these intervals do not estimate run-to-run or seed-to-seed uncertainty."
+  },
+  "provenance": {
+    "analysis_environment": {
+      "matplotlib": "3.11.1",
+      "numpy": "2.5.1",
+      "python": "3.12.13",
+      "scikit_learn": "1.9.0",
+      "scipy": "1.18.0",
+      "torch": "2.13.0"
+    },
+    "analysis_pyproject_sha256": "f2fceaf5a8042a63c81e7747beb842a524197496b697a61b510ee44caae60cd9",
+    "analysis_script_sha256": "cb01a79453cf21e19ffef63673ce70107041f7f8f57bce646251b79779b5f96c",
+    "analysis_uv_lock_sha256": "66a884755dd948138fdf6a6d63ca9e7bb6a46bedad8251028fafca6d7a182728",
+    "config_sha256": "677ffdcb9c0b3ea72031bff556af6a01f2f934be65bcbe415efdc93b6b859de0",
+    "harness_bundle_sha256": "fdcdb399c0f4d72c0f6d5286ae76be564fbb412891ed3480ed3357516e264392",
+    "harness_commit": "4181099b482a77a3eb632c724da277f9f0bf389b",
+    "paper_pdf_sha256": "705de6b9fb5740ed0ec95fb15d625becc3c0ee4d5c7c4ea8fa56fbe9cf87adf5",
+    "released_notebook_sha256": "5a272b3d487e525dc6b78c59dc1ce10fc4769da9a4b2b95f7992a981fcb2801b",
+    "upstream_commit": "d1e37bd3597ae507b1726e10d9b40ff942606ab3",
+    "upstream_manifest_sha256": "7819efdfa949d767ff1ef8d3deaf50be6e940b9a830b7867bb48f18c011b1788"
+  },
+  "schema_version": 1,
+  "scope": {
+    "broader_preregistered_k1_verdict_satisfied": false,
+    "broader_verdict_missing_or_unsatisfied": [
+      "continuous-coordinate control was not run",
+      "final held-out vocabulary trend is expected in only 13/20 adjacent comparisons"
+    ],
+    "checkpoint_alignment_note": "The final held-out probe is checkpoint-misaligned with the paper's best-over-training in-sample endpoint. This is an interpretation limitation, not an originally preregistered requirement.",
+    "grid_points": 25,
+    "grid_values": [
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "paper_style_endpoint": "max stepwise embedding-coordinate in-sample R2",
+    "paper_style_figure3_scaling_reproduction_complete": true,
+    "seed": 1
+  },
+  "verification": {
+    "all_25_jobs_unique": true,
+    "all_25_wrappers_completed": true,
+    "all_checkpoint_embeddings_match_standalone_arrays": true,
+    "all_checkpoints_load_weights_only": true,
+    "all_downloaded_artifact_hashes_match": true,
+    "all_effective_configs_exactly_canonical": true,
+    "all_final_heldout_probes_recomputed": true,
+    "all_learning_rate_transitions_exact": true,
+    "all_metric_arrays_finite_length_20001": true,
+    "checks_failed": 0,
+    "checks_passed": 2017
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "artifact_sha256": {
+    "artifacts.json": "73b0b7392a458e14f73e8f0498abeb48dbc8af36665edd352c8b12e94eefecb1",
+    "checkpoint.pt": "d1517b6f5d19170dc6969e8825cf5389a1948c32199cb62ed537611f576f7dd9",
+    "config.json": "94deb36ee2b348fd1ec89707d885d2cb693922c3606dcdaf6d72e99161c0eb3d",
+    "diagnostic.png": "96b2b9c5963797441f101a25a40132cd32ce32f47226db56acaf18488b3b67d4",
+    "evidence.npz": "4767dde7434d7d60c6afe70ecedcc777259276c0cd2290d8dece511dcea4987f",
+    "summary.json": "1517ac83fe764ebccba8e9fd2a4cbdaee8cde43b69fe4353cb4562383bac85c9"
+  },
+  "block_size": 100,
+  "bundle_files": [
+    "artifacts.json",
+    "checkpoint.pt",
+    "config.json",
+    "diagnostic.png",
+    "evidence.npz",
+    "summary.json"
+  ],
+  "checks_failed": 0,
+  "checks_passed": 8,
+  "dataset_aggregate_sha256": "4c7f1e55618ab86f176244cebbff363b69feb205fc61443dcee3758f4e111144",
+  "failures": [],
+  "modal_cloud_provider": "CLOUD_PROVIDER_AWS",
+  "modal_environment": "main",
+  "modal_function_call_id": "fc-01KZTY160X9C1BJ5SDDA7X7M69",
+  "modal_image_id": "im-MyP2090JC34RxljCUsTYn5",
+  "modal_input_id": "in-01KZTY16101KEMKBDAQ5QBA2T6:1786536564768-0",
+  "modal_region": "us-east-2",
+  "modal_task_id": "ta-01KZTY1PTPETYHAD2HDQJQ8VBR",
+  "mode": "producer",
+  "passed": true,
+  "persisted_verifier_checks_failed": 0,
+  "persisted_verifier_checks_passed": 8,
+  "persistence_verification_wall_seconds": 56.290192296999976,
+  "project_bundle_sha256": "9350c4cbb009ccd4c81d1e9a535a1f2c68ba6afcd53e82c6a1c669ff41c115f7",
+  "project_commit": "33db394420be658aa37ee83d4f4e1b4dc7f80ad3",
+  "run_id": "k3-sensitivity-20260811t180833z-33db394",
+  "run_kind": "sensitivity",
+  "run_wall_seconds": 1294.874476616,
+  "seed": 4,
+  "supports_claim_verdict": false
+}

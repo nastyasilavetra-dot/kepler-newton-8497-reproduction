@@ -1,0 +1,93 @@
+{
+  "claim_id": "K4",
+  "title": "Vafa checkpoint spatial locality",
+  "source_analysis": "fig2_vafa_spatial_map/fig2_analysis_spatial.ipynb",
+  "target": {
+    "x_probe_r2": 0.8592,
+    "y_probe_r2": 0.8587,
+    "metric_tolerance_is_descriptive_not_pass_fail": true
+  },
+  "paper_style_probe": {
+    "embedding_rows": 7000,
+    "coordinate_label": "(index - 3500) / 3500",
+    "estimator": "sklearn.linear_model.LinearRegression",
+    "fit_rows": "all",
+    "score_rows": "all",
+    "label": "paper_style_in_sample"
+  },
+  "held_out_extension": {
+    "split_unit": "token_index",
+    "test_rule": "index_modulo_5_equals_0",
+    "train_rule": "index_modulo_5_not_equals_0",
+    "estimator": "sklearn.linear_model.LinearRegression",
+    "label": "heldout_token_index_generalization",
+    "preregistered_before_checkpoint_metrics_were_loaded": true
+  },
+  "loader_agreement": {
+    "original_loader_requires_strict_state_dict_match": true,
+    "copied_notebook_uses_strict_false": true,
+    "independent_metric_reads_only_authenticated_embedding_tensors": true,
+    "audit_result": {
+      "original_loader_strict_match": true,
+      "original_loader_missing_keys": [],
+      "original_loader_unexpected_keys": [],
+      "copied_loader_strict_match": false,
+      "copied_loader_missing_keys": "blocks.0.attn.bias through blocks.11.attn.bias",
+      "copied_loader_unexpected_keys": [],
+      "missing_keys_are_deterministic_causal_masks": true,
+      "x_embedding_bit_identical_after_copied_load": true,
+      "y_embedding_bit_identical_after_copied_load": true
+    },
+    "source_files_sha256": {
+      "original_model_py": "42abba329cc1eb977a837963cd1079b7aa70e20584e24e8c666f9acf71e87e05",
+      "original_nanogpt_py": "f333a822fb8e72e22f2b3aed89c8f16f4ec648bd41270d73421e20b7e3f8cc5c",
+      "paper_copy_model_py": "c3ff704ab3fd626f8fbc9714e5d3e5f008e259b86dcbb7145d178692785afee7",
+      "paper_copy_nanogpt_py": "9e97816f66ef3886e4ac33db6178e4cc98fadc4ec67adea2e4bfa56acf3d0b40",
+      "paper_analysis_notebook": "3bde4c70c061df0965bb1d0511839cc6cfa15db0de7785d74d0456932a9d2717"
+    }
+  },
+  "requirements": {
+    "authenticated_checkpoint_provenance": true,
+    "record_sha256": true,
+    "no_retraining": true,
+    "independent_probe_recomputation": true,
+    "held_out_bins_or_points_if_possible": true
+  },
+  "checkpoint_source": {
+    "original_repository": "https://github.com/keyonvafa/inductive-bias-probes.git",
+    "original_repository_commit_inspected": "75152cc30d3d7dcd37995cba45fe9476a056b1b0",
+    "paper_repository_commit_inspected": "d1e37bd3597ae507b1726e10d9b40ff942606ab3",
+    "original_repository_license": "MIT",
+    "google_drive_folder": "https://drive.google.com/drive/folders/1qfdwQE2LpeZ1shGyrbX5y4xwze-DLbCF",
+    "archive_name": "next_token.zip",
+    "drive_file_id": "1VvNsecWEilXqzijmsBi0sVz--TII1Qqf",
+    "archive_size_bytes": 1210673524,
+    "archive_sha256": "56a92eed4f6d6d56e5dd3ab46fadb18a6c9535071e6141cd5c81838af75d08d1",
+    "archive_member": "next_token/ckpt.pt",
+    "checkpoint_compressed_bytes": 1210670730,
+    "checkpoint_uncompressed_bytes": 1302528498,
+    "checkpoint_zip_crc32": "76e14277",
+    "checkpoint_sha256": "c5c7f40cc35cc7f66dd3bab1243925a3cea154f6b2f08f119a7a97c6f88ccb51",
+    "safe_pickle_static_globals": [
+      "pathlib.PosixPath",
+      "numpy._core.multiarray.scalar",
+      "numpy.dtype"
+    ],
+    "checkpoint_metadata": {
+      "iter_num": 188749,
+      "epoch": 9,
+      "best_val_loss": 0.32194757,
+      "model_type": "gpt",
+      "n_embd": 768,
+      "n_layer": 12,
+      "n_head": 12,
+      "input_vocab_size": 7003,
+      "output_vocab_size": 7003,
+      "state_key_count": 153,
+      "parameter_count": 108530870,
+      "tensor_dtype": "torch.float32"
+    },
+    "note": "Archive size, CRC32, archive SHA-256, and decompressed checkpoint SHA-256 were verified locally. The archive also contains only macOS metadata entries besides the declared checkpoint payload."
+  },
+  "failure_policy": "If the cited checkpoint cannot be authenticated or retrieved, report inconclusive; never substitute our own model."
+}

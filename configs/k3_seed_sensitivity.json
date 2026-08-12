@@ -1,0 +1,105 @@
+{
+  "claim_id": "K3-S",
+  "title": "K3 endpoint seed-sensitivity and execution-repeatability extension",
+  "run_kind": "sensitivity",
+  "parent_claim_id": "K3",
+  "parent_config_sha256": "387b78f959e473037e12b21e5d52b39e33099cf42bd35920c8f151eb49b9de5e",
+  "parent_run_id": "k3-confirmatory-20260811t105710z-65ed122",
+  "parent_aggregate_summary_sha256": "e1b0de1115a2548983cede9cb32fa1fe62c7ce46c05d6f5c7b42913d2d427eac",
+  "parent_endpoint_summary_sha256": {
+    "2": "1bf1e31db2d89e9ad23a346962b20c6890d8a7d76a39234314ead991ce043038",
+    "100": "f29e9b36b462bbc7684043412fb3b74aace6a4919b6beff30a8d0dddd21c3341"
+  },
+  "parent_project_commit": "65ed122b8a5c89a61e6a33c978a2cc954b9d0712",
+  "parent_project_bundle_sha256": "55f6d4cbe75699e89ec3bd1b0df567473358733ff8ee2deec3d4890172fab154",
+  "parent_endpoint_artifact_sha256": {
+    "2": {
+      "artifacts.json": "0c083116430ec28476a4083cf53499b5bdf9a1637d313238e4c304c41be15472",
+      "checkpoint.pt": "2d62bed1877105cc2073914ac7671c24533bb4ab86e449e2280089d4c4a7e24d",
+      "config.json": "387b78f959e473037e12b21e5d52b39e33099cf42bd35920c8f151eb49b9de5e",
+      "diagnostic.png": "19e06bc441173b8ce695a44330d697fe725199782c6619695bb7c9f0d06f578d",
+      "evidence.npz": "aa74f2c25aae3e887dc652f2d652aa14195b33f83ac7a0adc76ba352fde3591f",
+      "summary.json": "1bf1e31db2d89e9ad23a346962b20c6890d8a7d76a39234314ead991ce043038"
+    },
+    "100": {
+      "artifacts.json": "3d04254b5a02de065cf2feeaaf893117f6a62331874d85538ffee88fe970c86c",
+      "checkpoint.pt": "77c731d27a13157c60c91bf00a73693e98d5e7df6559194b4a46fcaf157a1786",
+      "config.json": "387b78f959e473037e12b21e5d52b39e33099cf42bd35920c8f151eb49b9de5e",
+      "diagnostic.png": "d79fc3feb07af307e1fa8449d4606dabd3f037193ba1bdb0c702b097719bd1a7",
+      "evidence.npz": "8e20a7e5b1a26cbd2521d95c4ce95222c985174bcef7f345263c9284c4d43e1c",
+      "summary.json": "f29e9b36b462bbc7684043412fb3b74aace6a4919b6beff30a8d0dddd21c3341"
+    }
+  },
+  "dataset_aggregate_sha256": "4c7f1e55618ab86f176244cebbff363b69feb205fc61443dcee3758f4e111144",
+  "sensitivity": {
+    "block_size": [2, 100],
+    "seed": [1, 2, 3, 4, 5],
+    "device": "cuda",
+    "num_trajectories": 10000,
+    "num_points_per_trajectory": 100,
+    "noise_scale": 0.1,
+    "n_layer": 2,
+    "n_head": 1,
+    "n_embd": 32,
+    "input_dim": 2,
+    "attention_alpha": 0.0,
+    "bias": true,
+    "dropout": 0.0,
+    "n_steps": 20001,
+    "lr": 0.001,
+    "lr_schedule": {
+      "multiply_by": 0.1,
+      "at_step": 10000
+    },
+    "prob_freq": 100,
+    "loss_mask": "all",
+    "batch_size": 128,
+    "effective_batch_size_formula": "batch_size * 100 // block_size",
+    "optimizer": "torch.optim.AdamW",
+    "optimizer_betas": [0.9, 0.999],
+    "optimizer_epsilon": 1e-8,
+    "weight_decay": 0.0,
+    "probe_sample_size": 1000,
+    "initialization": "released_shape_dependent_same_seed"
+  },
+  "repeatability": {
+    "reference_seed": 1,
+    "new_repeat_is_aggregate_member": false,
+    "maximum_primary_family_score_absolute_difference": 0.01,
+    "maximum_primary_gap_absolute_difference": 0.02,
+    "stop_before_other_seeds_if_exceeded": true,
+    "checkpoint_byte_identity_reported_but_not_required": true
+  },
+  "seed_aggregate": {
+    "members": "original seed 1 plus new seeds 2, 3, 4, 5",
+    "per_seed_rule": "original K3 paper-style endpoint decision rule",
+    "classification": {
+      "consistent_support": "5 of 5 seeds satisfy the original support rule",
+      "consistent_non_support": "0 of 5 seeds satisfy the original support rule",
+      "seed_sensitive": "1 to 4 of 5 seeds satisfy the original support rule",
+      "execution_unstable": "the seed-1 repeatability gate fails"
+    },
+    "report": [
+      "all per-seed endpoint family scores",
+      "all per-seed directional gaps",
+      "support and refutation counts",
+      "median and full range across five seeds"
+    ],
+    "no_population_confidence_interval_claim": true
+  },
+  "local_diagnostics": {
+    "fixed_layer": "after_ln_f",
+    "compare_against": "paper per-target best of thirteen sites",
+    "held_out_bootstrap_unit": "orbital_identity",
+    "endpoint_bootstrap_pairing": "independent because endpoint sampled identity sets differ",
+    "bootstrap_resamples": 5000,
+    "bootstrap_seed": 8497,
+    "confidence_level": 0.95,
+    "scope": "conditional probe-measurement uncertainty, not training-seed uncertainty"
+  },
+  "controlled_common_initialization": {
+    "status": "not_authorized_by_this_config",
+    "warranted_only_if": "repeatability passes and seed aggregate is seed_sensitive",
+    "requires_new_config_and_paid-compute approval": true
+  }
+}
